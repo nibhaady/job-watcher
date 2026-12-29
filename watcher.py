@@ -125,16 +125,20 @@ def read_board(company, ats, token):
 def direct_jobs(cfg):
     boards = load_json(BOARDS_FILE, {})
     now = time.time()
+    overrides = cfg.get("board_overrides", {})
+    for c, b in overrides.items():  # your manual corrections always win
+        boards[c] = b
+        boards[f"_checked:{c}"] = now
     todo = [c for c in cfg["companies"]
-            if c not in boards or (boards[c] is None and now - boards.get(f"_checked:{c}", 0) > RETRY_MISSING_BOARDS_DAYS * 86400)]
+            if c not in overrides and (c not in boards or (boards[c] is None and now - boards.get(f"_checked:{c}", 0) > RETRY_MISSING_BOARDS_DAYS * 86400))]
     if todo:
         with ThreadPoolExecutor(16) as ex:
-            for c, found in zip(todo, ex.map(lambda c: discover(c, cfg.get("board_overrides", {})), todo)):
+            for c, found in zip(todo, ex.map(lambda c: discover(c, {}), todo)):
                 boards[c] = found
                 boards[f"_checked:{c}"] = now
                 print(f"  board for {c}: {found['ats'] + '/' + found['token'] if found else 'none (Simplify only)'}")
-        with open(BOARDS_FILE, "w") as f:
-            json.dump(boards, f, indent=1, sort_keys=True)
+    with open(BOARDS_FILE, "w") as f:
+        json.dump(boards, f, indent=1, sort_keys=True)
 
     live = [(c, b) for c, b in boards.items() if not c.startswith("_checked:") and b and c in cfg["companies"]]
     jobs, ok = [], set()

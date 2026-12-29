@@ -102,5 +102,8 @@
     "France",
     "Spain"
   ],
-  "board_overrides": {}
+  "board_overrides": {
+    "Capital One": null,
+    "LinkedIn": null
+  }
 }
