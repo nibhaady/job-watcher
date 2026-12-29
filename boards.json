@@ -14,10 +14,7 @@
  "Apple": null,
  "Atlassian": null,
  "Bloomberg": null,
- "Capital One": {
-  "ats": "lever",
-  "token": "capital"
- },
+ "Capital One": null,
  "Chewy": null,
  "Cisco": null,
  "Confluent": null,
@@ -54,10 +51,7 @@
   "token": "klaviyo"
  },
  "Liberty Mutual": null,
- "LinkedIn": {
-  "ats": "lever",
-  "token": "linkedin"
- },
+ "LinkedIn": null,
  "Mastercard": null,
  "MathWorks": null,
  "Meta": null,
@@ -122,7 +116,7 @@
  "_checked:Apple": 1798514132.960677,
  "_checked:Atlassian": 1798514132.960677,
  "_checked:Bloomberg": 1798514132.960677,
- "_checked:Capital One": 1798514132.960677,
+ "_checked:Capital One": 1798541763.9203365,
  "_checked:Chewy": 1798514132.960677,
  "_checked:Cisco": 1798514132.960677,
  "_checked:Confluent": 1798514132.960677,
@@ -144,7 +138,7 @@
  "_checked:JPMorgan Chase": 1798514132.960677,
  "_checked:Klaviyo": 1798514132.960677,
  "_checked:Liberty Mutual": 1798514132.960677,
- "_checked:LinkedIn": 1798514132.960677,
+ "_checked:LinkedIn": 1798541763.9203365,
  "_checked:Mastercard": 1798514132.960677,
  "_checked:MathWorks": 1798514132.960677,
  "_checked:Meta": 1798514132.960677,
