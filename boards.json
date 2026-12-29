@@ -1,0 +1,178 @@
+{
+ "Adobe": null,
+ "Airbnb": {
+  "ats": "greenhouse",
+  "token": "airbnb"
+ },
+ "Akamai Technologies": null,
+ "Amazon": null,
+ "American Express": null,
+ "Anthropic": {
+  "ats": "greenhouse",
+  "token": "anthropic"
+ },
+ "Apple": null,
+ "Atlassian": null,
+ "Bloomberg": null,
+ "Capital One": {
+  "ats": "lever",
+  "token": "capital"
+ },
+ "Chewy": null,
+ "Cisco": null,
+ "Confluent": null,
+ "Databricks": {
+  "ats": "greenhouse",
+  "token": "databricks"
+ },
+ "Datadog": {
+  "ats": "greenhouse",
+  "token": "datadog"
+ },
+ "DoorDash": null,
+ "DraftKings": null,
+ "Elastic": {
+  "ats": "greenhouse",
+  "token": "elastic"
+ },
+ "Expedia Group": null,
+ "Fidelity Investments": null,
+ "Fivetran": {
+  "ats": "greenhouse",
+  "token": "fivetran"
+ },
+ "Goldman Sachs": null,
+ "Google": null,
+ "HubSpot": null,
+ "IBM": null,
+ "Intel": null,
+ "Intuit": null,
+ "JP Morgan Chase": null,
+ "JPMorgan Chase": null,
+ "Klaviyo": {
+  "ats": "greenhouse",
+  "token": "klaviyo"
+ },
+ "Liberty Mutual": null,
+ "LinkedIn": {
+  "ats": "lever",
+  "token": "linkedin"
+ },
+ "Mastercard": null,
+ "MathWorks": null,
+ "Meta": null,
+ "Microsoft": null,
+ "MongoDB": {
+  "ats": "greenhouse",
+  "token": "mongodb"
+ },
+ "Morgan Stanley": null,
+ "NVIDIA": null,
+ "Netflix": null,
+ "OpenAI": {
+  "ats": "ashby",
+  "token": "openai"
+ },
+ "Oracle": null,
+ "PayPal": null,
+ "Perplexity AI": {
+  "ats": "ashby",
+  "token": "perplexity"
+ },
+ "Pinterest": {
+  "ats": "greenhouse",
+  "token": "pinterest"
+ },
+ "Qualcomm": null,
+ "Roblox": {
+  "ats": "greenhouse",
+  "token": "roblox"
+ },
+ "Salesforce": null,
+ "Scale AI": {
+  "ats": "greenhouse",
+  "token": "scaleai"
+ },
+ "ServiceNow": null,
+ "Snowflake": {
+  "ats": "ashby",
+  "token": "snowflake"
+ },
+ "Spotify": null,
+ "State Street": null,
+ "Stripe": {
+  "ats": "greenhouse",
+  "token": "stripe"
+ },
+ "Toast": {
+  "ats": "greenhouse",
+  "token": "toast"
+ },
+ "Uber": null,
+ "Visa": null,
+ "Walmart": null,
+ "Wayfair": null,
+ "Workday": null,
+ "_checked:Adobe": 1798514132.960677,
+ "_checked:Airbnb": 1798514132.960677,
+ "_checked:Akamai Technologies": 1798514132.960677,
+ "_checked:Amazon": 1798514132.960677,
+ "_checked:American Express": 1798514132.960677,
+ "_checked:Anthropic": 1798514132.960677,
+ "_checked:Apple": 1798514132.960677,
+ "_checked:Atlassian": 1798514132.960677,
+ "_checked:Bloomberg": 1798514132.960677,
+ "_checked:Capital One": 1798514132.960677,
+ "_checked:Chewy": 1798514132.960677,
+ "_checked:Cisco": 1798514132.960677,
+ "_checked:Confluent": 1798514132.960677,
+ "_checked:Databricks": 1798514132.960677,
+ "_checked:Datadog": 1798514132.960677,
+ "_checked:DoorDash": 1798514132.960677,
+ "_checked:DraftKings": 1798514132.960677,
+ "_checked:Elastic": 1798514132.960677,
+ "_checked:Expedia Group": 1798514132.960677,
+ "_checked:Fidelity Investments": 1798514132.960677,
+ "_checked:Fivetran": 1798514132.960677,
+ "_checked:Goldman Sachs": 1798514132.960677,
+ "_checked:Google": 1798514132.960677,
+ "_checked:HubSpot": 1798514132.960677,
+ "_checked:IBM": 1798514132.960677,
+ "_checked:Intel": 1798514132.960677,
+ "_checked:Intuit": 1798514132.960677,
+ "_checked:JP Morgan Chase": 1798514132.960677,
+ "_checked:JPMorgan Chase": 1798514132.960677,
+ "_checked:Klaviyo": 1798514132.960677,
+ "_checked:Liberty Mutual": 1798514132.960677,
+ "_checked:LinkedIn": 1798514132.960677,
+ "_checked:Mastercard": 1798514132.960677,
+ "_checked:MathWorks": 1798514132.960677,
+ "_checked:Meta": 1798514132.960677,
+ "_checked:Microsoft": 1798514132.960677,
+ "_checked:MongoDB": 1798514132.960677,
+ "_checked:Morgan Stanley": 1798514132.960677,
+ "_checked:NVIDIA": 1798514132.960677,
+ "_checked:Netflix": 1798514132.960677,
+ "_checked:OpenAI": 1798514132.960677,
+ "_checked:Oracle": 1798514132.960677,
+ "_checked:PayPal": 1798514132.960677,
+ "_checked:Perplexity AI": 1798514132.960677,
+ "_checked:Pinterest": 1798514132.960677,
+ "_checked:Qualcomm": 1798514132.960677,
+ "_checked:Roblox": 1798514132.960677,
+ "_checked:Salesforce": 1798514132.960677,
+ "_checked:Scale AI": 1798514132.960677,
+ "_checked:ServiceNow": 1798514132.960677,
+ "_checked:Snowflake": 1798514132.960677,
+ "_checked:Spotify": 1798514132.960677,
+ "_checked:State Street": 1798514132.960677,
+ "_checked:Stripe": 1798514132.960677,
+ "_checked:Toast": 1798514132.960677,
+ "_checked:Uber": 1798514132.960677,
+ "_checked:Visa": 1798514132.960677,
+ "_checked:Walmart": 1798514132.960677,
+ "_checked:Wayfair": 1798514132.960677,
+ "_checked:Workday": 1798514132.960677,
+ "_checked:dbt Labs": 1798514132.960677,
+ "dbt Labs": null
+}
